@@ -2,6 +2,14 @@ Download source code from
 
 https://github.com/busyentry/busyadventure/blob/master/wordcount/wordcount-source.jar
 
+Browse the test input data
+
+https://github.com/busyentry/busyadventure/tree/master/wordcount/data/in
+
+Browse the test output file
+
+https://github.com/busyentry/busyadventure/blob/master/wordcount/data/out/result.txt
+
 How to run this example:
 
 1) checkout everything (this might take a few minutes as the testing sample data is about 65 MB)
