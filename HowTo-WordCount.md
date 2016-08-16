@@ -1,6 +1,6 @@
 Download source code from 
 
-     https://github.com/busyentry/busyadventure/blob/master/wordcount/wordcount-source.jar
+https://github.com/busyentry/busyadventure/blob/master/wordcount/wordcount-source.jar
 
 How to run this example:
 
