@@ -1,3 +1,7 @@
+Download source code from 
+
+     https://github.com/busyentry/busyadventure/blob/master/wordcount/wordcount-source.jar
+
 How to run this example:
 
 1) checkout everything (this might take a few minutes as the testing sample data is about 65 MB)
