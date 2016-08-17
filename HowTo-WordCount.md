@@ -18,6 +18,8 @@ How to run this example:
 	
 2) run the jar file (this will take a few minutes as well for the program to process all the text and zip files)
 
+        cd busyadventure/wordcount
+
 	java -jar wordcount.jar data/in data/out/myresult.txt
 	
 3) verify the output file is under
