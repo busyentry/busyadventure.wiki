@@ -8,7 +8,9 @@
 3) I have worked on the installation, configuration and designing schemas of SOLR Cloud
 
 4) I have also designed and coded REST services in Java that bridge the Apps and SOLR. Why? SOLR Cloud doesn't have 
-     a) a data security model and  b) JOINs (at least with the version 6 at the time my project kicked off)
+     a) a data security model that meet our requirements (such as role/user permission based data access control)
+
+and  b) JOINs (at least with the version 6 at the time my project kicked off)
 
 5) I understand how SOLR Cloud works as well as when/why to use or not to use it
 
