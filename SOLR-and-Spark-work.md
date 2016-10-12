@@ -1,4 +1,4 @@
-1) A sample diagram I recently designed for a project. I blurred out the actual services name to strip out business related info. 
+1) A sample diagram I recently designed for a large project as the architect/dev lead/programmer. I blurred out the actual services name to strip out business related info. 
 
 ![](https://www.drivehq.com/file/DFPublishFile.aspx/FileID3742580876/Key7qhxosotoxhd/CIDSolr.jpg)
 
